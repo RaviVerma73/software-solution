@@ -23,4 +23,7 @@
 .env
 *.tsbuildinfo
 next-env.d.ts
-.zip
+
+#ZIP files
+
+*.zip
